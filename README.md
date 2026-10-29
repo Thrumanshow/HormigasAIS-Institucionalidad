@@ -1,11 +1,8 @@
-# 🐜 HormigasAIS — Institucionalidad y Registro de Marca
+# 🐜 HormigasAIS — Institucionalidad y Evidencia de Marca
 
-**Repositorio de custodia legal, propiedad intelectual y sello temporal
-de la marca HormigasAIS.**
+**Repositorio de custodia legal, propiedad intelectual y sello temporal de la marca HormigasAIS.**
 
-Este repositorio actúa como **Evidence Locker** — un registro inmutable
-de la existencia, autoría y arquitectura del ecosistema HormigasAIS,
-sellado criptográficamente desde el Nodo Maestro A16-SanMiguel-SV.
+Este repositorio actúa como **Evidence Locker** — un registro con hashes publicados de la existencia, autoría y arquitectura del ecosistema HormigasAIS, sellado criptográficamente desde el Nodo Maestro A16-SanMiguel-SV.
 
 ## Estructura del repositorio
 
@@ -21,12 +18,9 @@ sellado criptográficamente desde el Nodo Maestro A16-SanMiguel-SV.
 
 ## Verificación de autenticidad
 
-El archivo `MANIFEST_TOKEN.lbh` contiene el hash SHA-256 y la firma HMAC-SHA256
-de los 6 bloques concatenados, generados desde el Nodo A16 usando el
-Protocolo LBH v2.0.
+El archivo `MANIFEST_TOKEN.lbh` contiene el hash SHA-256 y la firma HMAC-SHA256 de los 6 bloques concatenados, generados desde el Nodo A16 usando el Protocolo LBH v2.0.
 
-Para verificar la integridad de cualquier bloque, cualquier auditor puede
-recalcular el SHA-256 de los archivos y compararlo contra el hash publicado.
+Para verificar la integridad de cualquier bloque, cualquier auditor puede recalcular el SHA-256 de los archivos y compararlo contra el hash publicado.
 
 ## Cadena de custodia
 
@@ -34,21 +28,20 @@ recalcular el SHA-256 de los archivos y compararlo contra el hash publicado.
 - **Dominio:** [hormigasais.com](https://hormigasais.com)
 - **Legal:** [docs.hormigasais.com/legal.html](https://docs.hormigasais.com/legal.html)
 - **SDK:** [docs.hormigasais.com/sdk.html](https://docs.hormigasais.com/sdk.html)
-- **DOI:** 10.5281/zenodo.19177759
+- **DOI:** [10.5281/zenodo.19177759](https://doi.org/10.5281/zenodo.19177759)
 
 ## Autor
 
-**Cristhiam Leonardo Hernández Quiñonez (CLHQ)**
-Fundador e Ingeniero de Protocolos — HormigasAIS
-Nodo A16-SanMiguel-SV · San Miguel, El Salvador
-clhq@hormigasais.com
+**Cristhiam Leonardo Hernández Quiñonez (CLHQ)**  
+Fundador e Ingeniero de Protocolos — HormigasAIS  
+Nodo A16-SanMiguel-SV · San Miguel, El Salvador 🇸🇻  
+clhq@hormigasais.com  
 
 CERT::LBH-INSTITUCIONALIDAD-V1-CLHQ
 
 ---
 
 ### Arquitectura y Ecosistema HormigasAIS
-* **Red P2P Base:** [LBH-Net](https://github.com/HormigasAIS/LBH-Net) — Red soberana distribuida basada en Protocolo LBH (Termux / UDP :9199 / TCP :9200 / SQLite / Ed25519).
 * **Vitrina Oficial:** [hormigasais.com](https://hormigasais.com)
 * **Documentación Técnica:** [docs.hormigasais.com](https://docs.hormigasais.com)
-* **Fundador:** CLHQ — Cristhiam Leonardo Hernández Quiñonez | El Salvador 2026 | DOI: 10.5281/zenodo.17767205
+* **Fundador:** CLHQ — Cristhiam Leonardo Hernández Quiñonez | El Salvador 2026 | DOI: [10.5281/zenodo.19177759](https://doi.org/10.5281/zenodo.19177759)
