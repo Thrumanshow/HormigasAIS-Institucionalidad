@@ -15,3 +15,7 @@ Este documento registra la alineación institucional interna del ecosistema Horm
 ## 3. Trazabilidad
 - Repositorio institucional: `HormigasAIS-Institucionalidad` (integrado en `main`; ajuste documental en rama `chore/mesentery-v2-docs-alignment`).
 - Coordinación con la especificación LBH (`lbh-spec` / `license-v2.0`).
+
+## 4. Preservación de bloques fundacionales y sellos
+- Los 6 bloques originales (`BLOQUE_1_MARCA.md` a `BLOQUE_6_MESENTERY.md`) y su manifiesto `MANIFEST_TOKEN.lbh` permanecen inalterados como evidencia histórica v1.0.
+- La capa `MESENTERY License v2.0 + CC BY-NC-ND 4.0` opera de forma aditiva sobre la documentación institucional, sin revocar ni romper la base `MPL-2.0` empleada por los SDKs públicos.
