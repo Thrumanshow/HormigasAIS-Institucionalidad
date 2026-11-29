@@ -1,8 +1,8 @@
 # MARCO INSTITUCIONAL INTERNO — MESENTERY LICENSE v2.0 + CC BY-NC-ND 4.0
 
-**Vigencia:** 2026-11-28  
-**Titular / Autoría:** Cristhiam Leonardo Hernández Quiñonez (CLHQ) — HormigasAIS  
-**Nodo de origen:** Nodo A16-SanMiguel-SV  
+**Vigencia:** 2026-11-28
+**Titular / Autoría:** Cristhiam Leonardo Hernández Quiñonez (CLHQ) — HormigasAIS
+**Nodo de origen:** Nodo A16-SanMiguel-SV
 
 ## 1. Propósito y alcance interno
 Este documento registra la alineación institucional interna del ecosistema HormigasAIS hacia **MESENTERY License v2.0** junto con **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** para la documentación, especificaciones y marcos institucionales.
@@ -13,5 +13,5 @@ Este documento registra la alineación institucional interna del ecosistema Horm
 - **Marca, identidad y soberanía:** La titularidad de HormigasAIS, sus marcas y su infraestructura se mantienen protegidas bajo los lineamientos de gobernanza del proyecto.
 
 ## 3. Trazabilidad
-- Repositorio institucional: `HormigasAIS-Institucionalidad` (rama `chore/mesentery-v2-alignment`).
+- Repositorio institucional: `HormigasAIS-Institucionalidad` (integrado en `main`; ajuste documental en rama `chore/mesentery-v2-docs-alignment`).
 - Coordinación con la especificación LBH (`lbh-spec` / `license-v2.0`).
