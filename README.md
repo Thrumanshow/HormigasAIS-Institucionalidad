@@ -14,6 +14,7 @@ Este repositorio actúa como **Evidence Locker** — un registro con hashes publ
 | [BLOQUE_4_LOGO.md](./BLOQUE_4_LOGO.md) | Propiedad Visual y Logotipo |
 | [BLOQUE_5_SUBMARCAS.md](./BLOQUE_5_SUBMARCAS.md) | Nodos y Submarcas Oficiales |
 | [BLOQUE_6_MESENTERY.md](./BLOQUE_6_MESENTERY.md) | LICENSE MESENTERY v1.0 |
+| [MESENTERY_V2_INSTITUCIONALIDAD.md](./MESENTERY_V2_INSTITUCIONALIDAD.md) | Marco interno MESENTERY v2.0 + CC BY-NC-ND 4.0 (vigente 2026-11-28; SDKs en MPL-2.0) |
 | [MANIFEST_TOKEN.lbh](./MANIFEST_TOKEN.lbh) | Sello Criptográfico SHA-256 + HMAC |
 
 ## Verificación de autenticidad
